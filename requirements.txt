@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+langgraph
+python-telegram-bot
+python-dotenv
+aiohttp
+beautifulsoup4
+lxml
+tqdm
+langchain
+langchain-community
+langchain-huggingface
+faiss-cpu
+sentence-transformers

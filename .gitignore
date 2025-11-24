@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+env/
+data/vector_store/
+data/chroma_db/
+data/catalog_errors_report.json
+data/retry_errors_report.json
